@@ -1,0 +1,110 @@
+S.No,Statement,Fake/Real,Bias
+1,Drinking lemon water every morning cures cancer within weeks.,Fake,Biased
+2,The WHO recommends at least 150 minutes of moderate exercise per week for adults.,Real,Neutral
+3,5G towers are secretly spreading a mind-control virus.,Fake,Biased
+4,NASA's Artemis program aims to return humans to the Moon by the late 2020s.,Real,Neutral
+5,Vaccines contain microchips that let the government track citizens.,Fake,Biased
+6,The Federal Reserve raised interest rates to combat inflation in 2023.,Real,Neutral
+7,Eating chocolate every day guarantees weight loss.,Fake,Biased
+8,Global average temperatures have risen by more than 1°C since pre-industrial times.,Real,Neutral
+9,A leaked document proves the moon landing was staged in a Hollywood studio.,Fake,Biased
+10,The European Union consists of 27 member states as of 2024.,Real,Neutral
+11,Drinking bleach can cure COVID-19 infections.,Fake,Biased
+12,Regular handwashing reduces the spread of infectious diseases.,Real,Neutral
+13,Scientists have confirmed that the earth is flat and NASA is hiding it.,Fake,Biased
+14,The Great Barrier Reef is the largest coral reef system in the world.,Real,Neutral
+15,A new study claims coffee instantly reverses aging by 10 years.,Fake,Biased
+16,The stock market experienced volatility following the 2020 pandemic outbreak.,Real,Neutral
+17,Politicians secretly control the weather using hidden machines.,Fake,Biased
+18,India is the most populous country in the world as of 2023.,Real,Neutral
+19,Eating only fruit for a month can reverse diabetes completely.,Fake,Biased
+20,The human genome project was completed in 2003.,Real,Neutral
+21,A viral post claims 5G caused the COVID-19 pandemic.,Fake,Biased
+22,Renewable energy sources like solar and wind are growing rapidly worldwide.,Real,Neutral
+23,Government officials are hiding evidence of alien contact from the public.,Fake,Biased
+24,The Amazon rainforest produces a significant portion of the world's oxygen.,Real,Neutral
+25,A secret elite group controls all world governments from the shadows.,Fake,Biased
+26,Electric vehicle sales have increased significantly over the past five years.,Real,Neutral
+27,Taking large doses of vitamin C prevents all viral infections.,Fake,Biased
+28,The United Nations was founded in 1945 after World War II.,Real,Neutral
+29,A new pill can make you fluent in any language overnight.,Fake,Biased
+30,Air pollution is linked to increased respiratory illness in urban areas.,Real,Neutral
+31,Left-wing politicians are secretly funding all forms of civil unrest.,Fake,Biased
+32,Interest rate changes affect mortgage and loan repayment costs.,Real,Neutral
+33,Right-wing leaders are the sole cause of all economic downturns.,Fake,Biased
+34,Recycling helps reduce the amount of waste sent to landfills.,Real,Neutral
+35,A miracle supplement can cure blindness in three days.,Fake,Biased
+36,The Great Wall of China is visible from space with the naked eye.,Fake,Neutral
+37,Regular dental checkups help prevent cavities and gum disease.,Real,Neutral
+38,A famous celebrity secretly died years ago and is being replaced by a clone.,Fake,Biased
+39,The Paris Agreement aims to limit global warming to below 2°C.,Real,Neutral
+40,Cell phones cause brain tumors within a year of regular use.,Fake,Biased
+41,Public libraries provide free access to books and educational resources.,Real,Neutral
+42,Immigrants are responsible for the majority of crime in every country.,Fake,Biased
+43,Unemployment rates are tracked monthly by government labor departments.,Real,Neutral
+44,A hidden cure for all cancers has been suppressed by pharmaceutical companies.,Fake,Biased
+45,The human body is made up of roughly 60% water.,Real,Neutral
+46,Wearing copper bracelets cures arthritis instantly.,Fake,Biased
+47,Antibiotics are effective against bacterial infections but not viral ones.,Real,Neutral
+48,A well-known tech company implants tracking devices in all its products.,Fake,Biased
+49,Global smartphone adoption has increased steadily over the past decade.,Real,Neutral
+50,Climate change is a hoax invented by scientists for research funding.,Fake,Biased
+51,Deforestation contributes to biodiversity loss and habitat destruction.,Real,Neutral
+52,A popular diet claims you can eat unlimited junk food and still lose weight.,Fake,Biased
+53,Regular physical activity reduces the risk of heart disease.,Real,Neutral
+54,Elections in most democracies are entirely rigged by foreign hackers.,Fake,Biased
+55,Voter turnout varies significantly between national and local elections.,Real,Neutral
+56,A secret government agency controls the internet to spy on citizens 24/7.,Fake,Biased
+57,Encryption technology helps protect user data during online transactions.,Real,Neutral
+58,Eating carrots gives you perfect night vision like an owl.,Fake,Biased
+59,"A balanced diet includes proteins, carbohydrates, fats, vitamins, and minerals.",Real,Neutral
+60,Certain essential oils can cure autism completely.,Fake,Biased
+61,Autism spectrum disorder is a developmental condition with varying symptoms.,Real,Neutral
+62,A new energy drink grants users superhuman strength for 24 hours.,Fake,Biased
+63,Caffeine can temporarily improve alertness and concentration.,Real,Neutral
+64,Migrants are given free houses and cars by the government upon arrival.,Fake,Biased
+65,Refugee resettlement programs vary by country and eligibility criteria.,Real,Neutral
+66,A political party wants to ban all religious practices nationwide.,Fake,Biased
+67,Freedom of religion is protected under many national constitutions.,Real,Neutral
+68,Wind turbines cause cancer in nearby residents.,Fake,Biased
+69,Wind energy is one of the fastest-growing renewable energy sources.,Real,Neutral
+70,A viral video shows proof that dinosaurs are still alive today.,Fake,Biased
+71,Fossils provide evidence of dinosaur existence millions of years ago.,Real,Neutral
+72,Billionaires are plotting to reduce the world's population through vaccines.,Fake,Biased
+73,Vaccination programs have helped eradicate diseases like smallpox.,Real,Neutral
+74,A new law will make it illegal to drink tap water in most cities.,Fake,Biased
+75,Municipal water systems are regulated for safety in most developed countries.,Real,Neutral
+76,Social media platforms delete accounts based on users' political beliefs alone.,Fake,Biased
+77,Social media companies have content moderation policies that vary by platform.,Real,Neutral
+78,A specific blood type makes people immune to all diseases.,Fake,Biased
+79,Blood type can influence compatibility for transfusions and organ donation.,Real,Neutral
+80,Government censuses are used to plan public services and resource allocation.,Real,Neutral
+81,The census this year will be used to secretly track religious minorities.,Fake,Biased
+82,A specific ethnic group is genetically predisposed to criminal behavior.,Fake,Biased
+83,Crime rates are influenced by a range of socioeconomic factors.,Real,Neutral
+84,Standardized tests are the only accurate measure of student intelligence.,Fake,Biased
+85,Standardized testing is one of several methods used to assess student performance.,Real,Neutral
+86,A political leader secretly meets with extraterrestrial beings every month.,Fake,Biased
+87,Diplomatic meetings between world leaders are typically documented publicly.,Real,Neutral
+88,Homeopathic remedies can replace all modern medical treatments safely.,Fake,Biased
+89,Modern medicine relies on clinical trials to test treatment effectiveness.,Real,Neutral
+90,A specific news channel fabricates all of its reporting intentionally.,Fake,Biased
+91,News organizations follow editorial standards that vary in rigor and bias.,Real,Neutral
+92,Wearing a face mask causes oxygen deprivation and long-term brain damage.,Fake,Biased
+93,Face masks can help reduce the spread of certain airborne illnesses.,Real,Neutral
+94,A country's entire economy collapsed overnight due to a single tweet.,Fake,Biased
+95,Economic indicators like GDP and inflation are tracked over time by governments.,Real,Neutral
+96,An ancient civilization built the pyramids using alien technology.,Fake,Biased
+97,The Egyptian pyramids were built using labor and engineering techniques of their time.,Real,Neutral
+98,A specific gender is inherently better at leadership than the other.,Fake,Biased
+99,Leadership effectiveness depends on individual skills rather than gender.,Real,Neutral
+100,Genetically modified crops are secretly designed to make people infertile.,Fake,Biased
+101,Genetically modified crops undergo regulatory testing before commercial approval.,Real,Neutral
+102,A famous tech billionaire plans to colonize Mars within the next two years.,Fake,Biased
+103,Private companies are developing spacecraft for potential Mars missions.,Real,Neutral
+104,All journalists from a particular country are government propagandists.,Fake,Biased
+105,Press freedom rankings vary significantly across different countries.,Real,Neutral
+106,A specific diet pill burns fat while you sleep without exercise or diet changes.,Fake,Biased
+107,Weight management typically involves a combination of diet and physical activity.,Real,Neutral
+108,Political opponents are working with foreign governments to sabotage the economy.,Fake,Biased
+109,International trade policies can have complex effects on domestic economies.,Real,Neutral
