@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 st.title("📰 AI Misinformation & Bias Analyzer")
-st.write("Enter a news article below to analyze whether it is fake and whether it contains bias.")
+st.write("Enter a statement below to analyze whether it is fake and whether it contains bias.")
 
 # User input
 text = st.text_area(
